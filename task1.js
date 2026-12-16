@@ -10,7 +10,7 @@ class Person {
 }
 
 class Student {
-    constructor(name, courses, grades) {
+    constructor(name) {
         this.name = name;
         this.courses = [];
         this.grades = [];

@@ -2,7 +2,7 @@ class BankAccount {
     constructor(balance) {
         if (!this.valueValidation(balance)) {
             console.log("Incorrect balance input! Please, try again.");
-            return;
+            return this.balance = 0;
         }
         else {
             this.balance = balance;
@@ -35,6 +35,7 @@ class BankAccount {
 
     getBalance() {
         console.log(`Your current balance: ${this.balance} NIS`);
+        return this.balance;
     }
 }
 
@@ -46,6 +47,7 @@ acc1.accountTopUp(7000);
 acc1.getBalance();
 
 const acc2 = new BankAccount(-5000);
+acc2.getBalance(); // 0 NIS
 const acc3 = new BankAccount([]);
 const acc4 = new BankAccount("5000");
 const acc5 = new BankAccount(NaN);
